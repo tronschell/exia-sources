@@ -1,0 +1,11 @@
+name: Ask for a removal
+description: For the owner of a site or work on this list
+title: "Remove "
+body:
+  - type: input
+    id: source
+    attributes: { label: Source }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Reason }

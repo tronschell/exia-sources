@@ -1,0 +1,261 @@
+[
+  {
+    "id": "keiyoushi-xkcd",
+    "name": "xkcd",
+    "group": "Webcomics",
+    "site": "https://xkcd.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-xkcd.json"
+  },
+  {
+    "id": "keiyoushi-cyanide-happiness",
+    "name": "Cyanide & Happiness",
+    "group": "Webcomics",
+    "site": "https://explosm.net",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-cyanide-happiness.json"
+  },
+  {
+    "id": "keiyoushi-saturday-morning-breakfast-comics",
+    "name": "Saturday Morning Breakfast Comics",
+    "group": "Webcomics",
+    "site": "https://smbc-comics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-saturday-morning-breakfast-comics.json"
+  },
+  {
+    "id": "keiyoushi-questionable-content",
+    "name": "Questionable Content",
+    "group": "Webcomics",
+    "site": "https://questionablecontent.net",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-questionable-content.json"
+  },
+  {
+    "id": "keiyoushi-the-order-of-the-stick-oots",
+    "name": "The Order of the Stick",
+    "group": "Webcomics",
+    "site": "https://giantitp.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-the-order-of-the-stick-oots.json"
+  },
+  {
+    "id": "keiyoushi-gunnerkrigg-court",
+    "name": "Gunnerkrigg Court",
+    "group": "Webcomics",
+    "site": "https://gunnerkrigg.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-gunnerkrigg-court.json"
+  },
+  {
+    "id": "keiyoushi-existential-comics",
+    "name": "Existential Comics",
+    "group": "Webcomics",
+    "site": "https://existentialcomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-existential-comics.json"
+  },
+  {
+    "id": "keiyoushi-schlock-mercenary",
+    "name": "Schlock Mercenary",
+    "group": "Webcomics",
+    "site": "https://schlockmercenary.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-schlock-mercenary.json"
+  },
+  {
+    "id": "keiyoushi-el-goonish-shive",
+    "name": "El Goonish Shive",
+    "group": "Webcomics",
+    "site": "https://egscomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-el-goonish-shive.json"
+  },
+  {
+    "id": "keiyoushi-broccoli-soup",
+    "name": "Broccoli Soup",
+    "group": "Webcomics",
+    "site": "https://politeandgood.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-broccoli-soup.json"
+  },
+  {
+    "id": "keiyoushi-clone-manga",
+    "name": "Clone Manga",
+    "group": "Webcomics",
+    "site": "https://manga.clone-army.org",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-clone-manga.json"
+  },
+  {
+    "id": "keiyoushi-clown-corps",
+    "name": "Clown Corps",
+    "group": "Webcomics",
+    "site": "https://clowncorps.net",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-clown-corps.json"
+  },
+  {
+    "id": "keiyoushi-collected-curios",
+    "name": "Collected Curios",
+    "group": "Webcomics",
+    "site": "https://collectedcurios.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-collected-curios.json"
+  },
+  {
+    "id": "keiyoushi-commit-strip",
+    "name": "CommitStrip",
+    "group": "Webcomics",
+    "site": "https://commitstrip.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-commit-strip.json"
+  },
+  {
+    "id": "keiyoushi-complex-bowler",
+    "name": "Complex Bowler",
+    "group": "Webcomics",
+    "site": "https://complexbowler.neocities.org",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-complex-bowler.json"
+  },
+  {
+    "id": "keiyoushi-dark-legacy-comics",
+    "name": "Dark Legacy Comics",
+    "group": "Webcomics",
+    "site": "https://darklegacycomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-dark-legacy-comics.json"
+  },
+  {
+    "id": "keiyoushi-elan-school",
+    "name": "Elan School",
+    "group": "Webcomics",
+    "site": "https://elan.school",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-elan-school.json"
+  },
+  {
+    "id": "keiyoushi-patch-friday",
+    "name": "Patch Friday",
+    "group": "Webcomics",
+    "site": "https://patchfriday.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-patch-friday.json"
+  },
+  {
+    "id": "keiyoushi-randowiz",
+    "name": "Randowis",
+    "group": "Webcomics",
+    "site": "https://randowis.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-randowiz.json"
+  },
+  {
+    "id": "keiyoushi-real-life-comics",
+    "name": "Real Life Comics",
+    "group": "Webcomics",
+    "site": "https://reallifecomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-real-life-comics.json"
+  },
+  {
+    "id": "keiyoushi-sandra-and-woo",
+    "name": "Sandra and Woo",
+    "group": "Webcomics",
+    "site": "https://sandraandwoo.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-sandra-and-woo.json"
+  },
+  {
+    "id": "keiyoushi-solar-and-sundry",
+    "name": "Solar and Sundry",
+    "group": "Webcomics",
+    "site": "https://sas-api.fly.dev",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-solar-and-sundry.json"
+  },
+  {
+    "id": "keiyoushi-super-mega",
+    "name": "Super Mega",
+    "group": "Webcomics",
+    "site": "https://supermegacomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-super-mega.json"
+  },
+  {
+    "id": "keiyoushi-swords-comic",
+    "name": "Swords Comic",
+    "group": "Webcomics",
+    "site": "https://swordscomic.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-swords-comic.json"
+  },
+  {
+    "id": "keiyoushi-the-wandering-inn",
+    "name": "The Wandering Inn",
+    "group": "Webcomics",
+    "site": "https://webcomic.wanderinginn.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-the-wandering-inn.json"
+  },
+  {
+    "id": "keiyoushi-vinnie-veritas-ccc",
+    "name": "CCC",
+    "group": "Webcomics",
+    "site": "https://ccc.vinnieveritas.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-vinnie-veritas-ccc.json"
+  },
+  {
+    "id": "keiyoushi-aethon-webcomics",
+    "name": "Aethon",
+    "group": "Official comics",
+    "site": "https://aethonwebcomics.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-aethon-webcomics.json"
+  },
+  {
+    "id": "keiyoushi-arknights-comics",
+    "name": "Arknights Comics",
+    "group": "Official comics",
+    "site": "https://arknights.global",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-arknights-comics.json"
+  },
+  {
+    "id": "keiyoushi-digimon-web",
+    "name": "Digimon Web",
+    "group": "Official comics",
+    "site": "https://digimon.net",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-digimon-web.json"
+  },
+  {
+    "id": "keiyoushi-holonometria",
+    "name": "Holonometria",
+    "group": "Official comics",
+    "site": "https://holoearth.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-holonometria.json"
+  },
+  {
+    "id": "keiyoushi-league-of-legends",
+    "name": "League of Legends",
+    "group": "Official comics",
+    "site": "https://universe.leagueoflegends.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-league-of-legends.json"
+  },
+  {
+    "id": "keiyoushi-mlbb-lore-comics",
+    "name": "Mobile Legends",
+    "group": "Official comics",
+    "site": "https://play.mobilelegends.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-mlbb-lore-comics.json"
+  },
+  {
+    "id": "archive-org",
+    "name": "Archive.org Movies",
+    "group": "Public domain",
+    "site": "https://archive.org",
+    "package": "https://projectexia.com/packages/sources/archive-org.json"
+  },
+  {
+    "id": "keiyoushi-digital-comic-museum",
+    "name": "Digital Comic Museum",
+    "group": "Public domain",
+    "site": "https://digitalcomicmuseum.com",
+    "package": "https://projectexia.com/packages/sources/keiyoushi-digital-comic-museum.json"
+  },
+  {
+    "id": "audius",
+    "name": "Audius",
+    "group": "Music and radio",
+    "site": "https://audius.co",
+    "package": "https://projectexia.com/packages/sources/audius.json"
+  },
+  {
+    "id": "internet-archive",
+    "name": "Internet Archive Music",
+    "group": "Music and radio",
+    "site": "https://archive.org",
+    "package": "https://projectexia.com/packages/sources/internet-archive.json"
+  },
+  {
+    "id": "radio-browser",
+    "name": "Radio Browser",
+    "group": "Music and radio",
+    "site": "https://radio-browser.info",
+    "package": "https://projectexia.com/packages/sources/radio-browser.json"
+  }
+]
