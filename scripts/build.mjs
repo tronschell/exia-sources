@@ -43,6 +43,8 @@ for (const group of new Set(sources.map((source) => source.group))) {
 const copies = JSON.parse(await readFile(new URL('stremio.json', root), 'utf8'))
 const readme = `<p align="center"><a href="${link('', 'home')}"><img src="assets/header.png" alt="Free sources for Project Exia"></a></p>
 
+<p align="center">List of free webcomics, movies, music, radio and Stremio addons you can add to Project Exia</p>
+
 <p align="center">
   <a href="${link('', 'home')}#download">${themed('get-exia', 'Get Exia', 36)}</a>
   <a href="${link('', 'home')}">${themed('website', 'Website', 36)}</a>
