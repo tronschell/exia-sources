@@ -1,5 +1,7 @@
 <p align="center"><a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=exia-sources"><img src="assets/header.png" alt="Free sources for Project Exia"></a></p>
 
+<p align="center">List of free webcomics, movies, music, radio and Stremio addons you can add to Project Exia</p>
+
 <p align="center">
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=exia-sources#download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-exia-dark.svg"><img src="assets/get-exia-light.svg" height="36" alt="Get Exia"></picture></a>
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=exia-sources"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg"><img src="assets/website-light.svg" height="36" alt="Website"></picture></a>
